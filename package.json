@@ -1,0 +1,19 @@
+{
+  "name": "bokori-ai-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "workspaces": [
+    "apps/web",
+    "apps/api",
+    "apps/worker",
+    "packages/shared"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "dev:web": "npm run dev -w @bokori/web",
+    "dev:api": "npm run start:dev -w @bokori/api",
+    "dev:worker": "npm run start:dev -w @bokori/worker"
+  }
+}
